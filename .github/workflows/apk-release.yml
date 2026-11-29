@@ -23,16 +23,16 @@ jobs:
       - name: verify size+sha
         run: |
           set -euo pipefail
-          test "$(stat -c%s build.bin)" -eq 170286658
-          test "$SHA" = "f772f8633c68cbc78f01273a1822d7cf5d1e10a8a60023ea4ad4fa7edc93cff1"
+          test "$(stat -c%s build.bin)" -eq 170290250
+          test "$SHA" = "0b8f4f9e82791052b3e50fe9030b2d7140f5e3fe392f94191039edcff045bf2f"
       - name: publish release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          gh release delete v1.36.6 --yes --cleanup-tag 2>/dev/null || true
-          gh release create v1.36.6 build.bin \
+          gh release delete v1.36.7 --yes --cleanup-tag 2>/dev/null || true
+          gh release create v1.36.7 build.bin \
             --repo "${{ github.repository }}" \
-            --title "1.36.6" \
+            --title "1.36.7" \
             --notes "sha256: $SHA"
-          gh release view v1.36.6 --repo "${{ github.repository }}" --json url,assets -q '.url'
+          gh release view v1.36.7 --repo "${{ github.repository }}" --json url,assets -q '.url'
