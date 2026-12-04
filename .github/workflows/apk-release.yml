@@ -24,15 +24,15 @@ jobs:
         run: |
           set -euo pipefail
           test "$(stat -c%s build.bin)" -eq 170290250
-          test "$SHA" = "0b8f4f9e82791052b3e50fe9030b2d7140f5e3fe392f94191039edcff045bf2f"
+          test "$SHA" = "ff0128779d87881c0a85928b029451af655cc768142ecf615ef87f6de96c66bd"
       - name: publish release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
-          gh release delete v1.36.7 --yes --cleanup-tag 2>/dev/null || true
-          gh release create v1.36.7 build.bin \
+          gh release delete v1.36.8 --yes --cleanup-tag 2>/dev/null || true
+          gh release create v1.36.8 build.bin \
             --repo "${{ github.repository }}" \
-            --title "1.36.7" \
+            --title "1.36.8" \
             --notes "sha256: $SHA"
-          gh release view v1.36.7 --repo "${{ github.repository }}" --json url,assets -q '.url'
+          gh release view v1.36.8 --repo "${{ github.repository }}" --json url,assets -q '.url'
