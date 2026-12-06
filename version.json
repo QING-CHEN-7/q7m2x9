@@ -8,11 +8,11 @@
     "note": "aux build"
   },
   "B": {
-    "versionCode": 257,
-    "versionName": "1.36.8",
-    "url": "https://ghfast.top/https://github.com/QING-CHEN-7/q7m2x9/releases/download/v1.36.8/build.bin",
-    "size": 170290250,
-    "sha256": "ff0128779d87881c0a85928b029451af655cc768142ecf615ef87f6de96c66bd",
+    "versionCode": 258,
+    "versionName": "1.36.9",
+    "url": "https://ghfast.top/https://github.com/QING-CHEN-7/q7m2x9/releases/download/v1.36.9/build.bin",
+    "size": 170537443,
+    "sha256": "74db0316e6aa764c4109af5d7887bb7326e992d7b287335ba058c7a593687b6b",
     "mirror_url": "/apk/mirror.apk"
   }
 }
