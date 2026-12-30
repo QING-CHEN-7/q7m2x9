@@ -8,11 +8,11 @@
     "note": "aux build"
   },
   "B": {
-    "versionCode": 262,
-    "versionName": "1.36.13",
+    "versionCode": 263,
+    "versionName": "1.36.14",
     "url": "/apk/mirror.apk",
-    "size": 170539147,
-    "sha256": "0644163a111ee0c71f97520f9f0d55c74a56e9296ace4f42d23f0376ae8cc117",
+    "size": 170555527,
+    "sha256": "33c8a80909fde5c6b7854ffe54e048f63a8be9af571e7d14a9395562c95b5ecb",
     "mirror_url": "/apk/mirror.apk"
   }
 }
